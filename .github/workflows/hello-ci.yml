@@ -1,0 +1,9 @@
+name: Greeting Workflow
+on: [push]
+
+jobs:
+  say-hello:
+   runs-on: ubuntu-latest
+   steps:
+         - name: Run a Greeting
+           run: echo "The CI pipeline has officially started!"
